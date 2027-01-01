@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="noindex,nofollow" name="robots"/>
+  <title>Portfolio Admin | Muhammad Farhan</title>
+  <link href="assets/img/favicon.png" rel="shortcut icon" type="image/png"/>
+  <link href="assets/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="assets/css/font-awesome.min.css" rel="stylesheet"/>
+  <link href="assets/css/admin.css" rel="stylesheet"/>
+</head>
+<body>
+  <main class="admin-shell">
+    <section class="admin-card auth-card" id="login-panel">
+      <div class="brand-mark"><img alt="Muhammad Farhan logo" src="assets/img/logo/logo.png"/></div>
+      <p class="eyebrow">PRIVATE DASHBOARD</p>
+      <h1>Portfolio Admin</h1>
+      <p>Sign in with the admin account configured in Supabase.</p>
+      <form id="login-form">
+        <label for="login-email">Email</label>
+        <input autocomplete="email" id="login-email" required type="email" value="mfarhandev@gmail.com"/>
+        <label for="login-password">Password</label>
+        <input autocomplete="current-password" id="login-password" required type="password"/>
+        <button class="primary-btn" type="submit"><i class="fa-solid fa-right-to-bracket"></i> Sign In</button>
+        <p class="form-message" id="login-message"></p>
+      </form>
+    </section>
+
+    <section class="dashboard" hidden id="dashboard-panel">
+      <header class="dashboard-header">
+        <div>
+          <p class="eyebrow">DYNAMIC PROJECT MANAGER</p>
+          <h1>Manage Projects</h1>
+          <p>Add, edit, publish, reorder, or delete projects without editing website code.</p>
+        </div>
+        <div class="header-actions">
+          <a class="secondary-btn" href="index.html" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Portfolio</a>
+          <button class="secondary-btn" id="logout-button" type="button"><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</button>
+        </div>
+      </header>
+
+      <div class="dashboard-grid">
+        <section class="admin-card editor-card">
+          <div class="card-heading">
+            <div><p class="eyebrow">PROJECT EDITOR</p><h2 id="editor-title">Add New Project</h2></div>
+            <button class="text-button" hidden id="cancel-edit" type="button">Cancel edit</button>
+          </div>
+          <form id="project-form">
+            <input id="project-id" type="hidden"/>
+            <input id="existing-image-path" type="hidden"/>
+
+            <div class="two-columns">
+              <div>
+                <label for="project-title">Project title *</label>
+                <input id="project-title" maxlength="90" required type="text"/>
+              </div>
+              <div>
+                <label for="project-category">Category *</label>
+                <select id="project-category" required>
+                  <option value="apps">Apps</option>
+                  <option value="ai-content">AI Content / UGC Ads</option>
+                  <option value="ai-agents">AI Agents</option>
+                  <option value="games">Games</option>
+                </select>
+              </div>
+            </div>
+
+            <label for="short-description">Short description *</label>
+            <textarea id="short-description" maxlength="180" required rows="3"></textarea>
+
+            <label for="full-description">Full description</label>
+            <textarea id="full-description" rows="6"></textarea>
+
+            <div class="image-upload-box">
+              <label for="project-image">Project image</label>
+              <input accept="image/jpeg,image/png,image/webp" id="project-image" type="file"/>
+              <small>JPG, PNG or WebP. Recommended: 1200 × 800 px, under 2 MB.</small>
+              <img alt="Selected project preview" hidden id="image-preview"/>
+            </div>
+
+            <div class="two-columns">
+              <div><label for="android-url">Android / Play Store link</label><input id="android-url" placeholder="https://play.google.com/..." type="url"/></div>
+              <div><label for="ios-url">iOS / App Store link</label><input id="ios-url" placeholder="https://apps.apple.com/..." type="url"/></div>
+            </div>
+
+            <label for="demo-url">Project URL (website, live demo or AI agent link)</label>
+            <input id="demo-url" placeholder="https://..." type="url"/>
+
+            <label for="video-url">Project video URL (YouTube, TikTok, Vimeo or MP4 link)</label>
+            <input id="video-url" placeholder="https://www.youtube.com/watch?v=... or https://.../video.mp4" type="url"/>
+            <small>Video portfolio popup mein play hoga. YouTube/TikTok/Vimeo/MP4 link chalega.</small>
+
+            <div class="two-columns compact-row">
+              <div><label for="sort-order">Display order</label><input id="sort-order" min="0" type="number" value="0"/></div>
+              <label class="switch-field"><input checked id="is-published" type="checkbox"/><span>Published</span></label>
+            </div>
+
+            <button class="primary-btn" id="save-project" type="submit"><i class="fa-solid fa-floppy-disk"></i> Save Project</button>
+            <p class="form-message" id="project-message"></p>
+          </form>
+        </section>
+
+        <section class="admin-card list-card">
+          <div class="card-heading">
+            <div><p class="eyebrow">CURRENT CONTENT</p><h2>All Projects</h2></div>
+            <button class="icon-button" id="refresh-projects" title="Refresh" type="button"><i class="fa-solid fa-rotate"></i></button>
+          </div>
+          <div class="project-list" id="project-list"><p class="empty-state">Loading projects...</p></div>
+        </section>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="assets/js/admin.js"></script>
+</body>
+</html>

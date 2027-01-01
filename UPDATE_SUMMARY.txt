@@ -1,0 +1,44 @@
+FARHAN PORTFOLIO — DYNAMIC PROJECT SYSTEM UPDATE
+
+1. Professional title changed to:
+   Senior Mobile App & AI Agent Engineer
+
+2. Dynamic Projects system added with fixed categories:
+   - Apps
+   - AI Agents
+   - Games
+
+3. Secure admin dashboard added:
+   - URL: /admin.html
+   - Supabase email/password authentication
+   - Add, edit, publish/unpublish, reorder and delete projects
+   - Upload project image
+   - Android, iOS and demo/agent links
+
+4. Contact form updated:
+   - Netlify Forms integration
+   - Submission success page
+   - Ready for email notifications to mfarhandev@gmail.com
+
+5. Deployment/setup files added:
+   - SETUP_GUIDE.md
+   - SUPABASE_SETUP.sql
+   - netlify.toml
+   - assets/js/supabase-config.js
+
+IMPORTANT:
+The dynamic features require the Supabase URL and anon key to be added to
+assets/js/supabase-config.js. Follow SETUP_GUIDE.md.
+
+LATEST PROJECT SECTION FIXES
+- Hero title locked to two controlled lines: Senior Mobile App / & AI Agent Engineer.
+- Dynamic projects use a stable 2-column CSS grid on desktop and 1 column on mobile.
+- Maximum 6 projects appear at one time in All or any selected category.
+- Apps, AI Agents, and Games filters now reload the correct category.
+- Project images and card heights are consistent; descriptions are clamped to 3 lines.
+- Clicking anywhere on a project card opens a details popup with full description and available links.
+- Legacy Isotope layout is disabled for the dynamic project grid to prevent section overlap.
+
+Hero title update:
+- Fixed to exactly 3 lines: Senior Mobile App / & AI Agent / Engineer.
+- Added safe responsive sizing to prevent clipping.
