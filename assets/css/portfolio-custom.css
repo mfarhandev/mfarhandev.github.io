@@ -374,3 +374,15 @@ body.light-mode #dynamic-portfolio-box .portfolio-item .content-box p {
 @media (max-width: 575px) {
     #dynamic-portfolio-box.portfolio-box { grid-template-columns: 1fr; gap: 18px; }
 }
+
+/* All Projects page: header sits on dark background */
+body[data-show-all-projects="true"] .tj-header-area {
+    background: #0c0713;
+}
+body[data-show-all-projects="true"] .tj-header-area.header-absolute {
+    position: relative;
+}
+body[data-show-all-projects="true"] .header-menu nav ul li a,
+body[data-show-all-projects="true"] .header-info-list ul li a {
+    color: var(--tj-white);
+}
