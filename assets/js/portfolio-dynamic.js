@@ -44,7 +44,7 @@ const EMPTY_LABELS = {
   games: "No game projects have been published yet.",
 };
 
-const MAX_VISIBLE_PROJECTS = 12;
+const MAX_VISIBLE_PROJECTS = document.body.dataset.showAllProjects === "true" ? 200 : 6;
 let projects = [];
 let activeFilter = "*";
 
