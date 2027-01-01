@@ -386,3 +386,4 @@ body[data-show-all-projects="true"] .header-menu nav ul li a,
 body[data-show-all-projects="true"] .header-info-list ul li a {
     color: var(--tj-white);
 }
+body[data-show-all-projects="true"] { background: #0c0713; }
