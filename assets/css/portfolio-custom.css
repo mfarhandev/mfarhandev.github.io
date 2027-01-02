@@ -407,3 +407,5 @@ body[data-show-all-projects="true"] { background: #0c0713; }
 .mfp-close:hover { background:#6d28d9 !important; transform:rotate(90deg); transition:.25s; }
 .project-link-btn { background:linear-gradient(135deg,#8750f7,#6d28d9); color:#fff !important; padding:12px 22px; border-radius:999px; font-weight:700; text-decoration:none; }
 @media(max-width:767px){ .dynamic-project-popup .popup_modal_content{padding:0 20px 28px} .dynamic-project-popup h2{font-size:26px} }
+.dynamic-project-popup .desc, .dynamic-project-popup .desc p, .dynamic-project-popup #project-modal-description, .dynamic-project-popup #project-modal-full-description { display:block !important; visibility:visible !important; opacity:1 !important; color:#e9e2ff !important; font-size:16px; line-height:1.75; }
+.dynamic-project-popup .portfolio_description .title { color:#fff !important; font-size:24px; margin-top:28px; }
