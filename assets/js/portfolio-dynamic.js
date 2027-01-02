@@ -168,7 +168,7 @@ function openProject(id) {
   const embed = videoEmbedUrl(project.video_url);
   if (embed) {
     heroBox.innerHTML = embed.endsWith(".mp4")
-      ? `<video controls playsinline style="width:100%;height:100%;object-fit:cover" src="${escapeHTML(embed)}"></video>`
+      ? `<video controls playsinline preload="metadata" style="width:100%;height:100%;object-fit:contain;background:#000" src="${escapeHTML(embed)}"></video>`
       : `<iframe src="${escapeHTML(embed)}" style="width:100%;aspect-ratio:16/9;border:0" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen title="${escapeHTML(project.title)} video"></iframe>`;
   } else {
     heroBox.innerHTML = '<img alt="Project preview" id="project-modal-image" src="assets/img/portfolio/1.jpg"/>';

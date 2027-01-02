@@ -426,3 +426,6 @@ body[data-show-all-projects="true"] { background: #0c0713; }
 .dynamic-project-popup .dynamic-project-hero { margin:0 !important; line-height:0; }
 .dynamic-project-popup .dynamic-project-hero img { display:block !important; width:100% !important; height:auto !important; max-height:280px !important; object-fit:contain !important; background:#0c0713; }
 .popup-mfp .mfp-container { padding:20px 0 !important; }
+.dynamic-project-hero { background:#000 !important; aspect-ratio:16/9; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+.dynamic-project-hero video, .dynamic-project-hero iframe { width:100% !important; height:100% !important; max-height:100% !important; object-fit:contain !important; background:#000; }
+.dynamic-project-hero img { width:100% !important; height:100% !important; max-height:100% !important; object-fit:contain !important; background:#000; }
