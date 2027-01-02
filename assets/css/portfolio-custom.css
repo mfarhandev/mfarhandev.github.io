@@ -391,3 +391,7 @@ body[data-show-all-projects="true"] { background: #0c0713; }
 .hero-image-box img:hover {
     transform: rotate(0deg) translateY(-4px) !important;
 }
+
+/* Hero image breathing room */
+.hero-image-box { padding: 18px; }
+.hero-image-box img { max-width: 92%; margin: 0 auto; display: block; }
