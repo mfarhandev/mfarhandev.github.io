@@ -409,3 +409,13 @@ body[data-show-all-projects="true"] { background: #0c0713; }
 @media(max-width:767px){ .dynamic-project-popup .popup_modal_content{padding:0 20px 28px} .dynamic-project-popup h2{font-size:26px} }
 .dynamic-project-popup .desc, .dynamic-project-popup .desc p, .dynamic-project-popup #project-modal-description, .dynamic-project-popup #project-modal-full-description { display:block !important; visibility:visible !important; opacity:1 !important; color:#e9e2ff !important; font-size:16px; line-height:1.75; }
 .dynamic-project-popup .portfolio_description .title { color:#fff !important; font-size:24px; margin-top:28px; }
+
+/* Compact popup fix */
+.mfp-container { padding: 16px !important; }
+.dynamic-project-popup { max-width: 680px !important; width: calc(100% - 32px) !important; margin: 16px auto !important; border-radius:18px !important; }
+.dynamic-project-popup .dynamic-project-hero img { max-height: 260px !important; object-fit: cover !important; }
+.dynamic-project-popup .popup_modal_content { padding: 0 24px 24px !important; }
+.dynamic-project-popup h2.title, .dynamic-project-popup #project-modal-title { font-size:26px !important; color:#ffffff !important; margin:16px 0 8px !important; }
+.dynamic-project-popup .desc p, .dynamic-project-popup #project-modal-description, .dynamic-project-popup #project-modal-full-description { color:#ffffff !important; opacity:1 !important; filter:none !important; text-shadow:none !important; font-size:15px !important; line-height:1.65 !important; font-weight:400 !important; }
+.dynamic-project-popup .portfolio_description .title { font-size:20px !important; color:#ffffff !important; }
+@media(max-width:767px){ .dynamic-project-popup{max-width:calc(100vw - 24px) !important} .dynamic-project-popup .dynamic-project-hero img{max-height:190px !important} }
