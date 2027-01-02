@@ -419,3 +419,10 @@ body[data-show-all-projects="true"] { background: #0c0713; }
 .dynamic-project-popup .desc p, .dynamic-project-popup #project-modal-description, .dynamic-project-popup #project-modal-full-description { color:#ffffff !important; opacity:1 !important; filter:none !important; text-shadow:none !important; font-size:15px !important; line-height:1.65 !important; font-weight:400 !important; }
 .dynamic-project-popup .portfolio_description .title { font-size:20px !important; color:#ffffff !important; }
 @media(max-width:767px){ .dynamic-project-popup{max-width:calc(100vw - 24px) !important} .dynamic-project-popup .dynamic-project-hero img{max-height:190px !important} }
+.dynamic-project-popup .popup_modal_content { background:#140b24 !important; padding-top:20px !important; }
+.dynamic-project-popup .portfolio_info { padding:0 !important; display:block !important; }
+.dynamic-project-popup .portfolio_info_text { max-width:100% !important; width:100% !important; }
+.dynamic-project-popup .portfolio_description { padding:0 !important; margin-top:22px !important; }
+.dynamic-project-popup .dynamic-project-hero { margin:0 !important; line-height:0; }
+.dynamic-project-popup .dynamic-project-hero img { display:block !important; width:100% !important; height:auto !important; max-height:280px !important; object-fit:contain !important; background:#0c0713; }
+.popup-mfp .mfp-container { padding:20px 0 !important; }
