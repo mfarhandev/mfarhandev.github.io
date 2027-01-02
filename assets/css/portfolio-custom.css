@@ -395,3 +395,15 @@ body[data-show-all-projects="true"] { background: #0c0713; }
 /* Hero image breathing room */
 .hero-image-box { padding: 18px; }
 .hero-image-box img { max-width: 92%; margin: 0 auto; display: block; }
+
+/* Professional project popup */
+.mfp-bg { background: rgba(5,2,12,.92); backdrop-filter: blur(6px); }
+.dynamic-project-popup { max-width: 920px; margin: 20px auto; background:#140b24; border:1px solid rgba(185,140,255,.35); border-radius:24px; overflow:hidden; box-shadow:0 30px 80px rgba(0,0,0,.6); position:relative; }
+.dynamic-project-popup .popup_modal_content { padding: 0 40px 40px; }
+.dynamic-project-popup .dynamic-project-hero img { max-height:420px; object-fit:cover; width:100%; }
+.dynamic-project-popup h2, .dynamic-project-popup .portfolio-title { color:#fff; font-size:34px; margin:24px 0 10px; }
+.dynamic-project-popup p { color:rgba(255,255,255,.78); line-height:1.7; }
+.mfp-close { position:absolute !important; top:14px !important; right:14px !important; width:44px !important; height:44px !important; line-height:44px !important; border-radius:50% !important; background:rgba(135,80,247,.95) !important; color:#fff !important; font-size:28px !important; opacity:1 !important; z-index:9999; cursor:pointer; }
+.mfp-close:hover { background:#6d28d9 !important; transform:rotate(90deg); transition:.25s; }
+.project-link-btn { background:linear-gradient(135deg,#8750f7,#6d28d9); color:#fff !important; padding:12px 22px; border-radius:999px; font-weight:700; text-decoration:none; }
+@media(max-width:767px){ .dynamic-project-popup .popup_modal_content{padding:0 20px 28px} .dynamic-project-popup h2{font-size:26px} }
