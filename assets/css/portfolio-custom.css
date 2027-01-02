@@ -387,3 +387,18 @@ body[data-show-all-projects="true"] .header-info-list ul li a {
     color: var(--tj-white);
 }
 body[data-show-all-projects="true"] { background: #0c0713; }
+
+/* Hero profile photo: straight professional frame, same face as CV/LinkedIn */
+.hero-image-box img {
+    transform: rotate(0deg) !important;
+    border-radius: 28px;
+    border: 2px solid rgba(135, 80, 247, .55);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, .45);
+    object-fit: cover;
+    object-position: center top;
+    aspect-ratio: 4 / 4.6;
+    width: 100%;
+}
+.hero-image-box img:hover {
+    transform: rotate(0deg) translateY(-4px) !important;
+}
